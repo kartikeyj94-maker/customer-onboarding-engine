@@ -4,7 +4,11 @@ This repository is a **clean snapshot** of the Customer Onboarding & Health Engi
 [builder-track-2027](https://github.com/kartikeyj94-maker/builder-track-2027) learning repository. It was **not** created by rewriting or extracting Git history:
 the full development history (commits, pull requests, review threads and CI runs) remains in the source repository.
 Code and documentation were written with **AI assistance** (Claude Code) under the author's direction; see the
-[Development approach](README.md#development-approach) section of the README.
+[Development approach](README.md#limitations-and-development-approach) section of the README.
+
+## Documentation evolution
+
+The checksum tables below describe the initial import at [`077921b`](https://github.com/kartikeyj94-maker/customer-onboarding-engine/commit/077921bd73b04cbda1a57be647f60db19155f4ed), not later documentation revisions. The retrospective PDR remains available at the [original source snapshot](https://github.com/kartikeyj94-maker/builder-track-2027/blob/5915f00f34f0d0a42b33ec6cad54aa5446dbe545/customer-onboarding-engine/PDR.md); the current reviewer-facing document is [CASE_STUDY.md](CASE_STUDY.md). The detailed technical reference is now [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ## Source
 
