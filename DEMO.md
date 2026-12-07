@@ -31,7 +31,7 @@ All commands and outputs below were rehearsed from a fresh clone of commit `5c68
 
 ## Before the demo (2 minutes, not timed)
 
-**Prerequisites:** complete [README section 10](README.md#10-local-installation-and-setup) once (clone, create `.venv`, `pip install -r requirements.txt`). You also need `curl`, `openssl` and `python3` (preinstalled on macOS). Port 8000 must be free (stop any other copy of the server first).
+**Prerequisites:** complete [technical setup](docs/ARCHITECTURE.md#10-local-installation-and-setup) once (clone, create `.venv`, `pip install -r requirements.txt`). You also need `curl`, `openssl` and `python3` (preinstalled on macOS). Port 8000 must be free (stop any other copy of the server first).
 
 **Terminal 1: run the server from a throwaway copy (empty portfolio)**
 

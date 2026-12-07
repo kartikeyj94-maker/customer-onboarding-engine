@@ -4,15 +4,15 @@
 >
 > No customer interviews, market validation, production usage or commercial outcomes exist for this product, and none are implied. Personas and workflows are based on the author's GTM and RevOps experience and are labelled as assumptions. All companies and people named are fictional.
 
-> **Standalone repository note.** This document was written in the [builder-track-2027](https://github.com/kartikeyj94-maker/builder-track-2027) repository and imported unchanged in substance at source commit `5915f00` (see [PROVENANCE.md](PROVENANCE.md)). Its test counts (201 service tests, 211 project tests, 236 repository-wide), CI runs and commit references describe **that repository at that time**. This standalone repository runs **208** tests (201 service + 7 supporting); see [README section 13](README.md#13-verified-test-counts).
+> **Standalone repository note.** This document was written in the [builder-track-2027](https://github.com/kartikeyj94-maker/builder-track-2027) repository and imported unchanged in substance at source commit `5915f00` (see [PROVENANCE.md](PROVENANCE.md)). Its test counts (201 service tests, 211 project tests, 236 repository-wide), CI runs and commit references describe **that repository at that time**. This standalone repository runs **208** tests (201 service + 7 supporting); see [technical reference](docs/ARCHITECTURE.md#13-verified-test-counts).
 
 | | |
 |---|---|
 | **Product** | Customer Onboarding & Health Engine (prototype) |
 | **Version documented** | `main` at merge commit `6ee9817` (2026-12-07) |
 | **Status** | MVP delivered and frozen; see [section 18](#18-delivered-versus-planned-functionality) |
-| **Owner** | Kartikey Jain (built with AI assistance; see [PDR section 16](PDR.md#16-ai-assisted-development-disclosure)) |
-| **Related documents** | [README.md](README.md) (setup and API reference) · [PDR.md](PDR.md) (development report and evidence) · [DEMO.md](DEMO.md) (five-minute demo) |
+| **Owner** | Kartikey Jain (built with AI assistance; see [development approach](CASE_STUDY.md#development-approach)) |
+| **Related documents** | [README.md](README.md) (setup and API reference) · [CASE_STUDY.md](CASE_STUDY.md) (case study and evidence) · [DEMO.md](DEMO.md) (five-minute demo) |
 
 **How to read the status labels used throughout:**
 
@@ -62,7 +62,7 @@
 4. recommends prioritised actions to the customer's owner;
 5. summarises the whole portfolio, including contract value at risk.
 
-The MVP is delivered: 10 endpoints, 201 service tests, passing CI and a personally run end-to-end demo (📏 see [PDR section 1](PDR.md#1-executive-summary)). It is a local prototype on fictional data, with no live CRM and no deployment.
+The MVP is delivered: 10 endpoints, 201 service tests, passing CI and a personally run end-to-end demo (📏 see [case study](CASE_STUDY.md)). It is a local prototype on fictional data, with no live CRM and no deployment.
 
 ## 2. Problem statement
 
@@ -115,7 +115,7 @@ flowchart LR
 
 ## 6. Proposed solution
 
-A small REST service with four rule-based modules behind ten endpoints (architecture in [README section 4](README.md#4-architecture) and [PDR section 6](PDR.md#6-system-architecture)):
+A small REST service with four rule-based modules behind ten endpoints (architecture in [technical reference](docs/ARCHITECTURE.md#4-architecture)):
 
 | Module | Responsibility |
 |---|---|
@@ -291,11 +291,11 @@ sequenceDiagram
 | Endpoints delivered | 10 of 10 planned | `app/main.py`; demo exercises all 10 |
 | FastAPI service tests | 201 passing | `python -m pytest tests -q` |
 | Onboarding project tests | 211 passing | `python -m pytest -q` |
-| Repository-wide Python tests | 236 passing | [PDR section 10](PDR.md#10-testing-and-quality-assurance) |
+| Repository-wide Python tests | 236 passing | [technical reference](docs/ARCHITECTURE.md#13-verified-test-counts) |
 | JavaScript tests | passing | `node scoring_logic.test.js` |
 | CI on `main` | 3 of 3 jobs passing | [Run 47914623370](https://github.com/kartikeyj94-maker/builder-track-2027/actions/runs/47914623370) |
-| Automated review threads resolved | 14 of 14 (13 explicitly confirmed fixed) | [PDR section 11](PDR.md#11-proofline-review-remediation) |
-| Demo scenes completed personally | 6 of 6, results matched script | [PDR section 12](PDR.md#12-verified-personal-demonstration-outcomes) |
+| Automated review threads resolved | 14 of 14 (13 explicitly confirmed fixed) | [delivery and verification](CASE_STUDY.md#delivery-and-verification) |
+| Demo scenes completed personally | 6 of 6, results matched script | [demo outcome](CASE_STUDY.md#workflow-and-outcome) |
 
 ### 💭 Hypothetical business metrics (not measured)
 
@@ -439,7 +439,7 @@ All 🔲 **proposed**. No work has started; development is frozen.
 | R-2 | Nine endpoints have no authentication | Unauthorised access if exposed | Local prototype only; FR-F03 before any exposure |
 | R-3 | JSON storage under real load or several processes | Lost or inconsistent data | Single process documented; FR-F02 |
 | R-4 | Slow-connection resource exhaustion | Server tied up | Body read bounded by the window; reverse proxy in FR-F04 |
-| R-5 | AI-assisted code the author cannot yet maintain alone | Slower debugging and change | Paused proficiency assessment to resume ([PDR section 17](PDR.md#17-learning-outcomes-and-deferred-proficiency-assessment)) |
+| R-5 | Maintainability of AI-assisted implementation | Slower debugging and change | Human review, regression tests and independent maintenance practice |
 | R-6 | Overstating a prototype as a product | Credibility | This PRD's status labels; Limitations in every document |
 
 ### Open questions
