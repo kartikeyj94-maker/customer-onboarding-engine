@@ -6,7 +6,8 @@
 > - **Problem:** manual sales-to-CS handovers delay onboarding and obscure blocked work and contract-value exposure.
 > - **Solution:** signed deal events create onboarding plans; explainable health scores, ranked CSM actions and portfolio summaries support intervention.
 > - **Proof 1:** personally operated six demo scenes; three fictional accounts, $144k contract value and $36k flagged at risk.
-> - **Proofs 2–3:** concurrent duplicate deliveries and failed writes tested; stalled uploads checked against a running server. [208 tests passed in standalone CI](https://github.com/kartikeyj94-maker/customer-onboarding-engine/actions/runs/47941597786).
+> - **Reliability:** tested concurrent duplicate deliveries and failed writes; checked stalled uploads against a running server.
+> - **Verification:** [208 tests passed in standalone CI](https://github.com/kartikeyj94-maker/customer-onboarding-engine/actions/runs/47954628518).
 > - **Limits:** AI-assisted local prototype, simulated CRM, deterministic rules; no live deployment or measured customer impact.
 
 [Case study](CASE_STUDY.md) · [Run the demo](DEMO.md) · [Architecture and API](docs/ARCHITECTURE.md) · [Requirements](PRD.md) · [Provenance](PROVENANCE.md)
