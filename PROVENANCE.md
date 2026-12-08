@@ -10,6 +10,8 @@ Code and documentation were written with **AI assistance** (Claude Code) under t
 
 The checksum tables below describe the initial import at [`077921b`](https://github.com/kartikeyj94-maker/customer-onboarding-engine/commit/077921bd73b04cbda1a57be647f60db19155f4ed), not later documentation revisions. The retrospective PDR remains available at the [original source snapshot](https://github.com/kartikeyj94-maker/builder-track-2027/blob/5915f00f34f0d0a42b33ec6cad54aa5446dbe545/customer-onboarding-engine/PDR.md); the current reviewer-facing document is [CASE_STUDY.md](CASE_STUDY.md). The detailed technical reference is now [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
+`PDR.md`, listed in the historical import table below, was subsequently replaced by `CASE_STUDY.md` in [commit `855d895`](https://github.com/kartikeyj94-maker/customer-onboarding-engine/commit/855d8953656f549e7bd43eb40ee6c417f779a397) (PR #2).
+
 ## Source
 
 | | |
