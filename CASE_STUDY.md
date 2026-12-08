@@ -32,6 +32,16 @@ flowchart LR
 
 All accounts are fictional. At-risk value is not an estimate of actual churn or lost revenue. Final demo: five overdue tasks, one blocked task and zero missed go-lives. See [DEMO.md](DEMO.md).
 
+### Actual product evidence
+
+![Live portfolio summary JSON for three fictional accounts](docs/assets/portfolio-summary.png)
+
+*Standalone demo on port 8001, captured 8 December 2026; the portfolio contains fictional records only.*
+
+![Webhook demonstration showing unsigned rejection, signed creation and idempotent replay](docs/assets/webhook-reliability.png)
+
+*Separate empty standalone demo on port 8002: HTTP 401, 201 and 200, with exactly one customer after replay. This is observed terminal output, not a mocked response.*
+
 ## Engineering trade-offs
 
 ### Idempotency and concurrency

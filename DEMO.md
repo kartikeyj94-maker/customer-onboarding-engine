@@ -158,6 +158,10 @@ created: False
 customers in system: 1
 ```
 
+![Actual webhook demonstration output](docs/assets/webhook-reliability.png)
+
+*Evidence from a separate isolated standalone run on port 8002, with one fictional customer after replay.*
+
 ## Scene 3 · 1:30–2:45 · Risk is detected and explained
 
 > *"Here's a deal that closed 30 days ago where nothing has been done. The health score doesn't just say 'at risk', it lists every reason, and the CSM gets a ranked to-do list."*
@@ -283,6 +287,10 @@ curl -s "$API/portfolio/summary" | pretty
 
 > *"$36k of $144k is at risk: that's Harbor & Pine, now scoring 30 because of four overdue tasks plus a task that is both blocked and overdue. Bluepeak and Lumen Ridge have fresh plans and are on track, so the average is (100 + 30 + 100) / 3 = 76.67."*
 
+![Actual portfolio summary response](docs/assets/portfolio-summary.png)
+
+*Captured from the standalone demo on port 8001 after reproducing the three-account scenario.*
+
 ## Scene 6 · 4:30–5:00 · Swagger and honest limits
 
 Switch to **http://127.0.0.1:8000/docs**: show the 10 endpoints, the documented signature headers on the webhook, and its 201/200/401/422/503 responses.
@@ -290,6 +298,10 @@ Switch to **http://127.0.0.1:8000/docs**: show the 10 endpoints, the documented 
 > *"To be clear about what this is: a rule-based prototype with a simulated CRM, not an AI product or a live integration. It's backed by 208 automated tests that run in CI. Next steps would be completion timestamps, a real database and authentication for the CSM endpoints."*
 
 ---
+
+![Working Swagger API interface](docs/assets/swagger-api.png)
+
+*Actual local API documentation showing ten endpoints.*
 
 ## After the demo
 
