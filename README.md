@@ -36,6 +36,10 @@ These figures are from a personally operated demo with **fictional customers**, 
 
 At-risk contract value is exposure under illustrative onboarding rules, not predicted churn or expected revenue loss. The [demo script](DEMO.md) reproduces the workflow through Terminal and Swagger UI.
 
+![Illustrative summary of three fictional customer accounts and their portfolio risk metrics](docs/assets/portfolio-illustration.png)
+
+*Illustrative visualisation created from the observed API results, not a built or deployed dashboard. [View the actual portfolio API response](docs/assets/portfolio-summary.png).*
+
 ## How it works
 
 ```mermaid
@@ -80,6 +84,12 @@ python -m pytest -q
 ```
 
 For a safe, empty-data walkthrough, follow [DEMO.md](DEMO.md). It runs Uvicorn from a disposable application copy, leaving existing customer records untouched. Swagger is available at `http://127.0.0.1:8000/docs` while the server runs. The webhook requires an exported shared secret; the app does not automatically load .env files.
+
+### Working API interface
+
+![Swagger UI showing the ten FastAPI endpoints](docs/assets/swagger-api.png)
+
+*Actual local Swagger interface. The application exposes an API, not a custom customer-facing frontend.*
 
 ## Verification
 
