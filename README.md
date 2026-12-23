@@ -1,5 +1,7 @@
 # Customer Onboarding & Health Engine
 
+🎥 **[Watch the product demo (4 min 36 sec)](https://youtu.be/JEsjmXLZdqk)**
+
 [![Tests](https://github.com/kartikeyj94-maker/customer-onboarding-engine/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/kartikeyj94-maker/customer-onboarding-engine/actions/workflows/tests.yml)
 
 > **TL;DR for reviewers**
